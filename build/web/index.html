@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>Registro de Empleado</title>
+        <meta charset="UTF-8">
+        <style>
+            body {
+                background-color: black;
+                color: white;
+                font-family: Arial;
+            }
+
+            .contenedor {
+                width: 400px;
+                margin: 80px auto;
+                padding: 30px;
+                background-color: #333;
+                border-radius: 10px;
+                text-align: center;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+
+            label {
+                font-size: 18px;
+            }
+
+            input, select {
+                width: 90%;
+                padding: 8px;
+                font-size: 16px;
+                margin-bottom: 15px;
+            }
+
+            button {
+                padding: 10px 25px;
+                font-size: 16px;
+                cursor: pointer;
+            }
+
+            a {
+                color: white;
+                font-size: 18px;
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <div class="contenedor">
+
+            <h1>Empleados</h1>
+
+        <a href="EmployeeServlet" style="color: white;">Lista de Empleados</a>
+        
+        <form action="EmployeeServlet" method="POST">
+            
+            Nombre: <input name="Nombre" type="text"> <br>
+            Departamento: 
+             
+            <select name="Departamento">
+                <option value="Gerencia">Gerencia</option>
+                <option value="Recursos Humanos">Recursos Humanos</option>
+                <option value="Producion">Producion</option>
+                <option value="Informática">Informática</option> 
+            </select>
+            
+            <br><br>
+            <button type="submit">Enviar</button>
+            
+        </form>        
+    </body>
+</html>
